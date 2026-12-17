@@ -32,12 +32,12 @@ All simulations solve the governing differential, stochastic, and Bayesian infer
 
 You can run all six notebooks directly in your browser without local installation:
 
-* **Sim 1 (3D Hubble Expansion $H(z)$):** [Open in Colab](https://google.com)
-* **Sim 2 (3D GW & Neutrino Dispersion):** [Open in Colab](https://google.com)
-* **Sim 3 (3D Macro-Quantum Balancing Loop):** [Open in Colab](https://google.com)
-* **Sim 4 (MCMC Bayesian Parameter Estimation):** [Open in Colab](https://google.com)
-* **Sim 5 (3D CERN Higgs Mass Fluctuations):** [Open in Colab](https://google.com)
-* **Sim 6 (3D EHT Event Horizon Phase Shear):** [Open in Colab](https://google.com)
+* **Sim 1 (3D Hubble Expansion $H(z)$):** [Open in Colab]([https://google.com](https://colab.research.google.com/drive/1nfLBhlgEhG-o3flGh6jp8GfbtJ1DzYQc)
+* **Sim 2 (3D GW & Neutrino Dispersion):** [Open in Colab]([https://google.com](https://colab.research.google.com/drive/1FB-E02fU3A2oMpW84YUjCvF9-KiAtdOe)
+* **Sim 3 (3D Macro-Quantum Balancing Loop):** [Open in Colab]([https://google.com](https://colab.research.google.com/drive/1d3-WBnDILubwzD_JMrikljI_Lnz0v_Mc)
+* **Sim 4 (MCMC Bayesian Parameter Estimation):** [Open in Colab]([https://google.com](https://colab.research.google.com/drive/14iHR6b7xuN5kM-sanL0p-l_4stgOqyQy)
+* **Sim 5 (3D CERN Higgs Mass Fluctuations):** [Open in Colab]([https://google.com](https://colab.research.google.com/drive/1KsIRVe-XouA_8AjWCjV9H4CC305LNe7w)
+* **Sim 6 (3D EHT Event Horizon Phase Shear):** [Open in Colab]([https://google.com](https://colab.research.google.com/drive/1KZr7VwSiiTcUXe3-iz3JSxyImiuHZchj)
 
 ---
 
@@ -53,7 +53,7 @@ Clone the repository and launch Jupyter Notebook:
 
 ```bash
 git clone https://github.com
-cd Unified-Quantum-Fluid-Cosmology
+cd Quantum-Superfluid-Cosmology-
 jupyter notebook
 ```
 
